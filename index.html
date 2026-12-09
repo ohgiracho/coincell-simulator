@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>코인셀 만들기 시뮬레이션</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/i18n.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/scoring.js"></script>
+    <script defer src="js/charts.js"></script>
+    <script defer src="js/visuals.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="lab-header">
+        <div class="header-inner">
+          <div class="header-brand">
+            <span class="header-emblem" aria-hidden="true">CR<b>2032</b></span>
+            <p class="eyebrow" data-i18n="masthead.eyebrow">Lithium-ion Half-cell Assembly</p>
+            <h1 data-i18n="masthead.title">코인셀 만들기 시뮬레이션</h1>
+            <p class="header-subtitle" data-i18n="masthead.subtitle">CR2032 공정 조건 · 적층 정밀도 기반 전기화학 성능 시뮬레이터</p>
+          </div>
+          <div class="header-actions">
+            <div class="lang-switch" role="group" aria-label="언어 선택" data-i18n-aria="masthead.langLabel">
+              <button class="lang-button is-active" type="button" data-lang="ko">한국어</button>
+              <button class="lang-button" type="button" data-lang="en">English</button>
+            </div>
+            <button class="ghost-button" type="button" data-action="history" data-i18n="masthead.history">실험 기록</button>
+            <button class="ghost-button" type="button" data-action="reset" data-i18n="masthead.reset">처음으로</button>
+          </div>
+        </div>
+      </header>
+
+      <main id="app" class="app" aria-live="polite"></main>
+    </div>
+  </body>
+</html>
